@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* LIGHT MODE */
+body.light {
+  background: #f4f7f6;
+  color: #222;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #0f1115;
+  color: #eaeaea;
+}
+
+header {
+  background: #0aa89e;
+  color: #fff;
+  padding: 30px;
+  text-align: center;
+}
+
+.hero {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.launch {
+  display: inline-block;
+  margin-top: 15px;
+  background: #111;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+.section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.section.light {
+  background: rgba(255,255,255,0.9);
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+body.dark .section.light {
+  background: #1a1d23;
+}
+
+.section h2 {
+  margin-bottom: 15px;
+  color: #0aa89e;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.step {
+  background: #f0f0f0;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+body.dark .step {
+  background: #2a2d34;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+}
+
+a {
+  color: #0aa89e;
+  text-decoration: none;
+}
+
+/* Theme Toggle Button (Small) */
+.theme-toggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 6px 8px;
+  border-radius: 50%;
+  border: none;
+  background: #0aa89e;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: #fff;
+  font-size: 30px;
+  padding: 18px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 24px;
+  }
+  .section {
+    padding: 30px 15px;
+  }
+}
+.waitlist-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+}
+
+.waitlist-form input,
+.waitlist-form button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+.waitlist-form button {
+  background: #0aa89e;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
